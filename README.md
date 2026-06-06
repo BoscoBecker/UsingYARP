@@ -1,4 +1,4 @@
-# LoadBalancingSample (YARP)
+# Reverse proxy + Load balance (YARP)
 
 A minimal YARP sample project that starts two backend services and a reverse proxy on .NET 9.
 
