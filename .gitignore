@@ -1,0 +1,70 @@
+# Build Folders
+bin/
+obj/
+artifacts/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of Package Restore
+**/packages/*
+# except build/, which is used as an MSBuild target.
+!**/packages/build/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# OS files
+*.DS_Store
+*.Thumbs.db
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# User-specific files
+*.rsuser
+*.dbmdl
+*.bak
+*.backup
+*.log
+*.vsix
+
+# Rider
+.idea/
+*.sln.iml
+
+# Dotnet tool files
+*.dotCover
+
+# Profile files
+*.pfx
+*.snk
+
+# Test result files
+TestResults/
+
+# Local instrumented Fakes
+FakesAssemblies/
+
+# msbuild logs
+*.log
+
+# Publish output
+publish/
+
+# JetBrains Rider configs
+.idea/
