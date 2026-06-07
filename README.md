@@ -19,14 +19,14 @@ The sample uses YARP configuration loaded in memory and demonstrates a simple lo
 From the sample directory:
 
 ```powershell
-cd d:\Development\TryYarp\LoadBalancingSample
+cd LoadBalancingSample
 dotnet run
 ```
 
 Or explicitly:
 
 ```powershell
-dotnet run --project d:\Development\TryYarp\LoadBalancingSample\LoadBalancingSample.csproj
+dotnet run --project LoadBalancingSample.csproj
 ```
 
 ## Test the proxy
