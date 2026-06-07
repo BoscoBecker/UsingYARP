@@ -16,17 +16,10 @@ The sample uses YARP configuration loaded in memory and demonstrates a simple lo
 
 ## Run the sample
 
-From the sample directory:
+Explicitly:
 
 ```powershell
-cd LoadBalancingSample
-dotnet run
-```
-
-Or explicitly:
-
-```powershell
-dotnet run --project LoadBalancingSample.csproj
+dotnet run --project ProxyLoadBalancingSample.csproj
 ```
 
 ## Test the proxy
